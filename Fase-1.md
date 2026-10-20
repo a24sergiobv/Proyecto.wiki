@@ -1,0 +1,96 @@
+# Plan Director de Seguridade — TechFlow Solutions S.L.
+
+**Versión:** 1.0  
+**Data:** [data]  
+**Elaborado por:** [nomes do grupo]  
+**Estado:** Borrador / Aprobado
+
+---
+
+## 1. Presentación da organización
+
+| Campo | Detalle |
+|---|---|
+| Nome | TechFlow Solutions S.L. |
+| Sector | Desenvolvemento de software e soporte TI |
+| Nº empregados | 35 (28 Santiago + 7 Madrid) |
+| Datos que manexa | Datos de clientes, contratos, código fonte |
+| Normativa aplicable | RXPD, [engadir outras se procede] |
+
+---
+
+## 2. Situación actual de seguridade
+
+### 2.1 Inventario de activos principais
+
+| ID | Activo | Tipo | Propietario | Criticidade (A/M/B) |
+|---|---|---|---|---|
+| A01 | Servidor web (app clientes) | Hardware/Software | Dpto. TI | Alta |
+| A02 | Base de datos de clientes | Datos | Dpto. TI | Alta |
+| A03 | Equipos de usuario (35) | Hardware | Usuarios | Media |
+| A04 | Rede WiFi corporativa | Infraestrutura | Dpto. TI | Media |
+| A05 | Conexión remota Madrid | Infraestrutura | Dpto. TI | Alta |
+| [...]| [...] | [...] | [...] | [...] |
+
+> Engadide todos os activos relevantes que identifiquedes no escenario.
+
+### 2.2 Estado actual das medidas de seguridade
+
+| Área | Medida actual | Valoración |
+|---|---|---|
+| Control de acceso | Sen política formal de contrasinais | ❌ Inexistente |
+| Copias de seguridade | Sen procedemento documentado | ❌ Inexistente |
+| Rede | WiFi sen segmentación | ⚠️ Deficiente |
+| Xestión de incidentes | Sen rexistro nin procedemento | ❌ Inexistente |
+| Actualizacións | Sen política de parches | ❌ Inexistente |
+| [...]| [...] | [...] |
+
+### 2.3 Nivel de madurez estimado
+
+> Usade o modelo de 5 niveis de INCIBE: Inexistente / Inicial / Xestionado / Optimizado / Excelente
+
+**Nivel actual estimado: [indicade nivel e xustificádeo en 3-4 liñas]**
+
+---
+
+## 3. Obxectivos de seguridade
+
+> ¿Onde queremos estar en 12 meses? Os obxectivos deben ser medibles.
+
+| Obxectivo | Indicador de éxito | Prazo |
+|---|---|---|
+| Implantar política de contrasinais | 100% usuarios con contrasinal conforme á política | 1 mes |
+| Establecer copias de seguridade | Backup diario verificado semanalmente | 2 meses |
+| Segmentar rede corporativa | VLANs separadas por departamento operativas | 3 meses |
+| [...] | [...] | [...] |
+
+---
+
+## 4. Proxectos e iniciativas priorizadas
+
+> Esta sección complétase tras a análise de riscos (Parte 2).
+
+| Prioridade | Iniciativa | RA/Risco que mitiga | Custo estimado | Prazo |
+|---|---|---|---|---|
+| 1 | [...] | [...] | [...] | [...] |
+| 2 | [...] | [...] | [...] | [...] |
+
+---
+
+## 5. Marco de referencia utilizado
+
+> Indicade que estándar(es) ou guías seguistes e por que.
+
+- **INCIBE — Protege tu empresa:** guía de referencia para PEMEs españolas, publicada polo organismo nacional de ciberseguridade.
+- **[Engadir: ISO 27001 / ENS / NIST CSF / outro]:** [xustificación de por que aplica a TechFlow]
+
+---
+
+## 6. Aprobación e revisión
+
+| Rol | Nome | Sinatura | Data |
+|---|---|---|---|
+| Responsable de seguridade | | | |
+| Dirección | | | |
+
+> **Revisión prevista:** [data, habitualmente anual ou tras un incidente]
