@@ -1,0 +1,1 @@
+![CIA](https://www.stationx.net/wp-content/uploads/2023/08/Understanding-the-CIA-Triad.png)
