@@ -81,6 +81,10 @@ A empresa carece dun plan director de seguridade apropiado para garantir o cumpl
 | Centralización de control de contas de usuario | Implementar AD na empresa | 5 meses |
 | Monitorización de servidor | Rexistrar estado de servizos e versións | 3 meses |
 | Wifi visitantes | Separar o wifi utilizado polos visitantes do utilizado polo personal | 2 meses |
+| Política de actualizacións | Establece control de actualizacións centralizado, limitar libertades dos usuarios | 4 meses |
+| Control de permisos | Principio de mínimo acceso | 8 meses |
+| Cifrado de discos | Aplicar cifrado bitlocker a todos os discos | 7 meses |
+| Uso obligatorio de ordenador de empresa | Usuarios remotos sempre utilizarán o ordenador da empresa | 9 meses |
 ---
 
 ## 4. Proxectos e iniciativas priorizadas
