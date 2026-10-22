@@ -1,9 +1,9 @@
 # Plan Director de Seguridade — TechFlow Solutions S.L.
 
 **Versión:** 1.0  
-**Data:** [data]  
+**Data:** 22/10/2026  
 **Elaborado por:** [nomes do grupo]  
-**Estado:** Borrador / Aprobado
+**Estado:** Borrador
 
 ---
 
