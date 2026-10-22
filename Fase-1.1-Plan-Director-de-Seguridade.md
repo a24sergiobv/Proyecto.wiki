@@ -80,7 +80,7 @@ A empresa carece dun plan director de seguridade apropiado para garantir o cumpl
 | Xestión centralizada de IP | IPs xestionadas por DHCP | 3 meses |
 | Centralización de control de contas de usuario | Implementar AD na empresa | 5 meses |
 | Monitorización de servidor | Rexistrar estado de servizos e versións | 3 meses |
-|  |  |  |
+| Wifi visitantes | Separar o wifi utilizado polos visitantes do utilizado polo personal | 2 meses |
 ---
 
 ## 4. Proxectos e iniciativas priorizadas
