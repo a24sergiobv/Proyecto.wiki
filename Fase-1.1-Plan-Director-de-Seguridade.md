@@ -47,7 +47,7 @@
 | Rede | WiFi sen segmentación | ⚠️ Deficiente |
 | Xestión de incidentes | Sen rexistro nin procedemento | ❌ Inexistente |
 | Actualizacións | Sen política de parches | ❌ Inexistente |
-|  |  |  |
+| Xestión de servizos informáticos | Non se coñece o estado do certificado nin cando caduca | ❌ Inexistente |
 |  | [...] | [...] |
 
 ### 2.3 Nivel de madurez estimado
