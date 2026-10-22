@@ -40,12 +40,13 @@
 
 | Área | Medida actual | Valoración |
 |---|---|---|
-| Control de acceso | Sen política formal de contrasinais | ❌ Inexistente |
+| Control de acceso lógico | Sen política formal de contrasinais | ❌ Inexistente |
+| Control de acceso físico | Usan equipos del trabajo para uso personal | 
 | Copias de seguridade | Sen procedemento documentado | ❌ Inexistente |
 | Rede | WiFi sen segmentación | ⚠️ Deficiente |
 | Xestión de incidentes | Sen rexistro nin procedemento | ❌ Inexistente |
 | Actualizacións | Sen política de parches | ❌ Inexistente |
-| [...]| [...] | [...] |
+|  | [...] | [...] |
 
 ### 2.3 Nivel de madurez estimado
 
