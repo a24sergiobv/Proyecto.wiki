@@ -2,7 +2,7 @@
 
 **Versión:** 1.0  
 **Data:** 22/10/2026  
-**Elaborado por:** [nomes do grupo]  
+**Elaborado por:** César Baena Abuín, Sergio Boullón Veiga, Fernando Lázaro Masen Ferreiro
 **Estado:** Borrador
 
 ---
