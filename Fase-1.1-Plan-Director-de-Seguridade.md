@@ -41,7 +41,7 @@
 | Área | Medida actual | Valoración |
 |---|---|---|
 | Control de acceso lógico | Sen política formal de contrasinais | ❌ Inexistente |
-| Control de acceso físico | Usan equipos del trabajo para uso personal | 
+| Xestión de activos | Usan equipos de traballo para uso persoal | ⚠️ Deficiente |
 | Copias de seguridade | Sen procedemento documentado | ❌ Inexistente |
 | Rede | WiFi sen segmentación | ⚠️ Deficiente |
 | Xestión de incidentes | Sen rexistro nin procedemento | ❌ Inexistente |
