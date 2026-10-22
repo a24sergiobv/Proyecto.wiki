@@ -57,7 +57,8 @@
 
 > Usade o modelo de 5 niveis de INCIBE: Inexistente / Inicial / Xestionado / Optimizado / Excelente
 
-**Nivel actual estimado: [indicade nivel e xustificádeo en 3-4 liñas]**
+Nivel estimado: Inicial
+La empresa carece de un plan director de seguridad apropiado para garantizar el cumplimiento de medidas en materia de ciberseguridad y protección de datos. Es necesario intervenir con hurgencia para garantizar que la empresa pueda continuar en funcionamiento.   
 
 ---
 
