@@ -52,6 +52,7 @@
 | Xestión de servizos informáticos | Non se coñece o estado do certificado nin cando caduca | ❌ Inexistente |
 | Acceso remoto | Utilizan metodos de comunicación anticuados (telnet) para acceder á rede da empresa | ⚠️ Deficiente |
 | Xestión de servidores | Sen control de servizos ou versións de SO | ❌ Inexistente |
+| Infraestructura | No estan centralizados los recursos en red, ya que no esta implementado Active Directory | ❌ Inexistente |
 
 ### 2.3 Nivel de madurez estimado
 
