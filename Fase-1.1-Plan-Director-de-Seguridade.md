@@ -33,6 +33,8 @@
 | A06 | Servidor de ficheros | Hardware/Software | Dpto. TI | Alta |
 | A07 | Servidor de correo | Hardware/Software | Dpto. TI | Alta |
 | A08 | Software de xestión de proxectos | Software | Dpto. TI | Alta |
+| A09 | Administradores de sistemas | Personal | Recursos humanos | Alta |
+| A09 | Datos de proyectos, contratos y código fuente  | Software | Dirección | critica |
 
 > Engadide todos os activos relevantes que identifiquedes no escenario.
 
@@ -74,7 +76,7 @@ La empresa carece de un plan director de seguridad apropiado para garantizar el 
 | Segmentar rede corporativa | VLANs separadas por departamento operativas | 3 meses |
 | Implantar un firewall | Firewall para filtrado de toda a rede | 1,5 mes |
 | Implantar acceso remoto seguro | Acceso remoto únicamente mediante VPN | 2 meses |
-| Aplicar certificado | Rexistrar información de certificado SSL para comunicación HTTPS | 1 mes |
+| Aplicar certificado | Rexistrar información de certificado SSL para comunicación HTTPS y utilizar licencia. | 1 mes |
 | Xestión centralizada de IP | IPs xestionadas por DHCP | 3 meses |
 | Centralización de control de contas de usuario | Implementar AD na empresa | 5 meses |
 | Monitorización de servidor | Rexistrar estado de servizos e versións | 3 meses |
