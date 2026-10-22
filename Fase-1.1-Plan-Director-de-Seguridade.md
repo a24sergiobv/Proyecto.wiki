@@ -52,7 +52,6 @@
 | Xestión de servizos informáticos | Non se coñece o estado do certificado nin cando caduca | ❌ Inexistente |
 | Acceso remoto | Utilizan metodos de comunicación anticuados (telnet) para acceder á rede da empresa | ⚠️ Deficiente |
 | Xestión de servidores | Sen control de servizos ou versións de SO | ❌ Inexistente |
-| Infraestructura | No estan centralizados los recursos en red, ya que no esta implementado Active Directory | ❌ Inexistente |
 
 ### 2.3 Nivel de madurez estimado
 
@@ -70,10 +69,16 @@ La empresa carece de un plan director de seguridad apropiado para garantizar el 
 | Obxectivo | Indicador de éxito | Prazo |
 |---|---|---|
 | Implantar política de contrasinais | 100% usuarios con contrasinal conforme á política | 1 mes |
+| Implantar MFA | Usuarios usan cisco Duo para iniciar sesión unha vez ao día | 1 mes |
 | Establecer copias de seguridade | Backup diario verificado semanalmente | 2 meses |
 | Segmentar rede corporativa | VLANs separadas por departamento operativas | 3 meses |
-| [...] | [...] | [...] |
-
+| Implantar un firewall | Firewall para filtrado de toda a rede | 1,5 mes |
+| Implantar acceso remoto seguro | Acceso remoto únicamente mediante VPN | 2 meses |
+| Aplicar certificado | Rexistrar información de certificado SSL para comunicación HTTPS | 1 mes |
+| Xestión centralizada de IP | IPs xestionadas por DHCP | 3 meses |
+| Centralización de control de contas de usuario | Implementar AD na empresa | 5 meses |
+| Monitorización de servidor | Rexistrar estado de servizos e versións | 3 meses |
+|  |  |  |
 ---
 
 ## 4. Proxectos e iniciativas priorizadas
