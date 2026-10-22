@@ -15,7 +15,7 @@
 | Sector | Desenvolvemento de software e soporte TI |
 | Nº empregados | 35 (28 Santiago + 7 Madrid) |
 | Datos que manexa | Datos de clientes, contratos, código fonte |
-| Normativa aplicable | RXPD, [engadir outras se procede] |
+| Normativa aplicable | RXPD, NIS2 |
 
 ---
 
