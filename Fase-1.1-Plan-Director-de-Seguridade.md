@@ -30,8 +30,8 @@
 | A03 | Equipos de usuario (35) | Hardware | Usuarios | Media |
 | A04 | Rede WiFi corporativa | Infraestrutura | Dpto. TI | Media |
 | A05 | Conexión remota Madrid | Infraestrutura | Dpto. TI | Alta |
-| A06 | Servidor de ficheros | Hardware/Software | Dpto. T | Alta |
-| A07 | Servidor de correo | Hardware/Software | Dpto. T | Alta |
+| A06 | Servidor de ficheros | Hardware/Software | Dpto. TI | Alta |
+| A07 | Servidor de correo | Hardware/Software | Dpto. TI | Alta |
 
 > Engadide todos os activos relevantes que identifiquedes no escenario.
 
