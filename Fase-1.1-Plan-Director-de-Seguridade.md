@@ -34,7 +34,7 @@
 | A07 | Servidor de correo | Hardware/Software | Dpto. TI | Alta |
 | A08 | Software de xestión de proxectos | Software | Dpto. TI | Alta |
 | A09 | Administradores de sistemas | Personal | Recursos humanos | Alta |
-| A09 | Datos de proyectos, contratos y código fuente  | Software | Dirección | critica |
+| A09 | Datos de proxectos, contratos e código fuente  | Software | Dirección | critica |
 
 > Engadide todos os activos relevantes que identifiquedes no escenario.
 
@@ -60,7 +60,7 @@
 > Usade o modelo de 5 niveis de INCIBE: Inexistente / Inicial / Xestionado / Optimizado / Excelente
 
 Nivel estimado: Inicial
-La empresa carece de un plan director de seguridad apropiado para garantizar el cumplimiento de medidas en materia de ciberseguridad y protección de datos. Es necesario intervenir con hurgencia para garantizar que la empresa pueda continuar en funcionamiento.   
+A empresa carece dun plan director de seguridade apropiado para garantir o cumplimiento de medidas en materia de ciberseguridade e protección de datos. É necesario intervir con urxencia para garantir ca empresa poida continuar en funcionamento.   
 
 ---
 
