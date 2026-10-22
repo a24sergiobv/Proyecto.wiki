@@ -32,6 +32,7 @@
 | A05 | Conexión remota Madrid | Infraestrutura | Dpto. TI | Alta |
 | A06 | Servidor de ficheros | Hardware/Software | Dpto. TI | Alta |
 | A07 | Servidor de correo | Hardware/Software | Dpto. TI | Alta |
+| A08 | Software de gestión de proyectos | Software | Dpto. TI | Alta |
 
 > Engadide todos os activos relevantes que identifiquedes no escenario.
 
