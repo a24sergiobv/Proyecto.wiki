@@ -45,10 +45,13 @@
 | Xestión de activos da empresa | Usan equipos de traballo para uso persoal | ⚠️ Deficiente |
 | Copias de seguridade | Sen procedemento documentado | ❌ Inexistente |
 | Rede | WiFi sen segmentación | ⚠️ Deficiente |
+| Rede | Non existe documentación das direccións IP de cada equipo | ❌ Inexistente |
+| Seguridade de rede | Sen firewall | ❌ Inexistente |
 | Xestión de incidentes | Sen rexistro nin procedemento | ❌ Inexistente |
 | Actualizacións | Sen política de parches | ❌ Inexistente |
 | Xestión de servizos informáticos | Non se coñece o estado do certificado nin cando caduca | ❌ Inexistente |
-|  | [...] | [...] |
+| Acceso remoto | Utilizan metodos de comunicación anticuados (telnet) para acceder á rede da empresa | ⚠️ Deficiente |
+| Xestión de servidores | Sen control de servizos ou versións de SO | ❌ Inexistente |
 
 ### 2.3 Nivel de madurez estimado
 
