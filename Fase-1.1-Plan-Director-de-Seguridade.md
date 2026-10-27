@@ -33,10 +33,10 @@
 | A06 | Servidor de ficheros | Hardware/Software | Dpto. TI | Alta |
 | A07 | Servidor de correo | Hardware/Software | Dpto. TI | Alta |
 | A08 | Software de xestión de proxectos | Software | Dpto. TI | Alta |
-| A09 | Administradores de sistemas | Personal | Recursos humanos | Alta |
-| A10 | Datos de proxectos | Software | Dirección | critica |
-| A11 | Datos de contratos | Software | Dirección | critica |
-| A12 | Datos de código fonte  | Software | Dirección | critica |
+| A09 | Administradores de sistemas | Personal | Recursos humanos | Crítica |
+| A10 | Datos de proxectos | Software | Dirección | Critica |
+| A11 | Datos de contratos | Software | Dirección | Critica |
+| A12 | Datos de código fonte  | Software | Dirección | Critica |
 
 > Engadide todos os activos relevantes que identifiquedes no escenario.
 
