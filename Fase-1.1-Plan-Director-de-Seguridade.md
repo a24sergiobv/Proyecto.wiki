@@ -36,7 +36,7 @@
 | A09 | Administradores de sistemas | Personal | Recursos humanos | Alta |
 | A10 | Datos de proxectos | Software | Dirección | critica |
 | A11 | Datos de contratos | Software | Dirección | critica |
-| A12 | Datos de código fuente  | Software | Dirección | critica |
+| A12 | Datos de código fonte  | Software | Dirección | critica |
 
 > Engadide todos os activos relevantes que identifiquedes no escenario.
 
