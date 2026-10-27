@@ -10,8 +10,8 @@
 
 | ID | Activo | Ameaza | Vulnerabilidade | Probabilidade (1-5) | Impacto (1-5) | Risco (P×I) | Nivel | Salvagarda proposta |
 |---|---|---|---|---|---|---|---|---|
-| R01 | | | | | | | | |
-| R02 | | | | | | | | |
+| R01 | Servidor web (app clientes) | Posibilidade de inxección | XSS (Cross-Site Scripting) | 5 | 5 | 25 | Crítico | Securizar o código |
+| R02 | Base de datos clientes |  | | | | | | |
 | R03 | | | | | | | | |
 | [...] | | | | | | | | |
 
