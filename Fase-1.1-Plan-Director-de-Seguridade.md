@@ -72,21 +72,18 @@ A empresa carece dun plan director de seguridade apropiado para garantir o cumpl
 
 | Obxectivo | Indicador de éxito | Prazo |
 |---|---|---|
-| Implantar política de contrasinais | 100% usuarios con contrasinal conforme á política | 1 mes |
-| Implantar MFA | Usuarios usan cisco Duo para iniciar sesión unha vez ao día | 1 mes |
+| Implantar control de acceso seguro | 100% usuarios con contrasinal conforme á política, usuarios usan cisco Duo para iniciar sesión unha vez ao día | 3 meses |
 | Establecer copias de seguridade | Backup diario verificado semanalmente | 2 meses |
-| Segmentar rede corporativa | VLANs separadas por departamento operativas | 3 meses |
+| Securizar rede | VLANs separadas por departamento operativas, separar o wifi utilizado polos visitantes do utilizado polo personal | 3 meses |
 | Implantar un firewall | Firewall para filtrado de toda a rede | 1,5 mes |
-| Implantar acceso remoto seguro | Acceso remoto únicamente mediante VPN | 2 meses |
 | Aplicar certificado | Rexistrar información de certificado SSL para comunicación HTTPS y utilizar licencia. | 1 mes |
 | Xestión centralizada de IP | IPs xestionadas por DHCP | 3 meses |
 | Centralización de control de contas de usuario | Implementar AD na empresa | 5 meses |
-| Monitorización de servidor | Rexistrar estado de servizos e versións | 3 meses |
-| Wifi visitantes | Separar o wifi utilizado polos visitantes do utilizado polo personal | 2 meses |
+| Monitorización de dispositivos | Rexistrar estado de servizos e versións de servidores e equipos clientes | 3 meses |
 | Política de actualizacións | Establece control de actualizacións centralizado, limitar libertades dos usuarios | 4 meses |
-| Control de permisos | Principio de mínimo acceso | 8 meses |
-| Cifrado de discos | Aplicar cifrado bitlocker a todos os discos | 7 meses |
-| Uso obligatorio de ordenador de empresa | Usuarios remotos sempre utilizarán o ordenador da empresa | 9 meses |
+| Establecer control de permisos | Principio de mínimo acceso | 8 meses |
+| Cifrar de discos | Aplicar cifrado bitlocker a todos os discos | 7 meses |
+| Limitar acceso remoto | Usuarios remotos sempre utilizarán o ordenador da empresa, acceso remoto únicamente mediante VPN, acceso con dispositivos persoais restrinxido únicamente ao correo | 9 meses |
 ---
 
 ## 4. Proxectos e iniciativas priorizadas
