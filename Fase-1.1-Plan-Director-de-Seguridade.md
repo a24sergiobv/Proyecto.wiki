@@ -34,7 +34,9 @@
 | A07 | Servidor de correo | Hardware/Software | Dpto. TI | Alta |
 | A08 | Software de xestión de proxectos | Software | Dpto. TI | Alta |
 | A09 | Administradores de sistemas | Personal | Recursos humanos | Alta |
-| A09 | Datos de proxectos, contratos e código fuente  | Software | Dirección | critica |
+| A09 | Datos de proxectos | Software | Dirección | critica |
+| A10 | Datos de contratos | Software | Dirección | critica |
+| A11 | Datos de código fuente  | Software | Dirección | critica |
 
 > Engadide todos os activos relevantes que identifiquedes no escenario.
 
