@@ -11,7 +11,7 @@
 | ID | Activo | Ameaza | Vulnerabilidade | Probabilidade (1-5) | Impacto (1-5) | Risco (P×I) | Nivel | Salvagarda proposta |
 |---|---|---|---|---|---|---|---|---|
 | R01 | Servidor web (app clientes) | Posibilidade de inxección | XSS (Cross-Site Scripting) | 5 | 5 | 25 | Crítico | Securizar o código |
-| R01 | Servidor web (app clientes) | Ataques DDos | Falta de dispositivo que bloquee os ataques DDOS | 5 | 5 | 25 | Crítico | Adquirir un dispositivo appliance anti-DDoS  |
+| R01 | Servidor web (app clientes) | Ataques DDos | Falta de bloqueo ante ataques DDOS | 5 | 5 | 25 | Crítico | Adquirir un dispositivo appliance anti-DDoS  |
 | R02 | Base de datos clientes | Posibilidad de inxección  | XSS (Cross-Site Scriptiing) | 5  | 5  | 25  | Crítico | Securizar o código  |
 | R03 | Base de datos | Posibilidade de robo da infromacion. No podese recuperar. | Falta de redundancia e copias de seguridade dos datos.  | 5  |  5 | 25  | Crítico | Realizar cópias de seguridade periódicas. |
 | R04 | Administradores de sistemas  |  Posibilidad de phishing  |  Falta de concienciación dos traballadores de IT  | 1  | 5  | 5  | alto | Charlas de concienciación ao personal informático.  |
@@ -53,7 +53,7 @@
 | 4 | R05 | Red WiFi corporativa | Intrusión o pivoting | 🔴 | Segmentar a rede en VLANs e despregar un fierwall | 3 meses |
 |5 | R06 | Conexión remota Madrid | Posibilidad de sniffing   | 🔴 | Usar VPN o SSH | 2 meses |
 | 6 | R01 | Servidor web (app clientes) | Posibilidade de inxección | 🔴 | Securizar o código | 1 meses |
-| 7 | R01 | Servidor web (app clientes) | Posibilidade de ataque DDOS | 🔴 | Adquirir un dispositivo appliance anti-DDOS | 2 semanas |
+| 7 | R01 | Servidor web (app clientes) | Posibilidade de ataque DDOS | 🔴 | Implantar un sistema anti ataques DDos| 2 semanas |
 | 8 | R08 | Datos críticos| Ransomware | 🔴 | Implementar antivirus, firewall e control de versións | 4 meses |
 | 9 | R10  | Conta do usuário  | Robo das credenciais | 🟠 | Establecer requisitos de contrasinal e MFA | 2 semanas | 
 | 10  | R04  | Administradores de sistemas  | Phishing no correo corporativo | 🟡 | Charlas de concienciación aos traballadores da empresa | 1 mes |
@@ -75,7 +75,7 @@
 | ID Risco | Opción elixida | Xustificación |
 |---|---|---|
 | R01 | Mitigar | O código será securizado con ferramentas modernas, reducindo en grande medida o risco |
-| R01 | Mitigar | O dispositivo será mercado evitando así os ataques|
+| R01 | Mitigar | implementar un sistema para evitar así os ataques|
 | R02 | Mitigar | O código será securizado con ferramentas modernas, reducindo en grande medida o risco |
 | R03 | Transferir | Asegurar a redundancia do servizo contratando unha empresa externa para obter dispoñibilidade. Esto consigue un mellor servizo por un prezo razoable |
 | R05 | Mitigar | Securizar a rede supón un beneficio enorme para a empresa que lle permitirá operar sin interrupción cumplindo a lei |
