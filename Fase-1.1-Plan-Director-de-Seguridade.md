@@ -88,7 +88,7 @@ A empresa carece dun plan director de seguridade apropiado para garantir o cumpl
 | Establecer control de permisos | Principio de mínimo acceso | 8 meses |
 | Cifrar de discos | Aplicar cifrado bitlocker a todos os discos | 7 meses |
 | Limitar acceso remoto | Usuarios remotos sempre utilizarán o ordenador da empresa, acceso remoto únicamente mediante VPN, acceso con dispositivos persoais restrinxido únicamente ao correo | 9 meses |
-| Asegurar alta disponibilidade | Adquirir un SAI para o funcionamento apropiado do servidor en situaciones críticas. | 9 meses |
+| Asegurar alta dispoñibilidade | Adquirir un SAI para o funcionamento apropiado do servidor en situaciones críticas. | 9 meses |
 | Asegurar disponibilidade do servidor | anti-DDoS  para asegurar un correcto funcionamento do servidor | 2 semanas |
 ---
 
