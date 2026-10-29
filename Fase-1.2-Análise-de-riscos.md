@@ -52,11 +52,12 @@
 | 3 | R03 | Base de datos | Posibilidade de robo da infromacion. No podese recuperar. | 🔴 | Realizar copias de seguridade periodicas ou semanales.  |  1 mes |
 | 4 | R05 | Red WiFi corporativa | Intrusión o pivoting | 🔴 | Segmentar a rede en VLANs e despregar un fierwall | 3 meses |
 |5 | R06 | Conexión remota Madrid | Posibilidad de sniffing   | 🔴 | Usar VPN o SSH | 2 meses |
-| 6 | R01 | Servidor web (app clientes) | Posibilidade de inxección | 🔴 | Securizar o código| 1 meses |
-| 7 | R08 | Datos críticos| Ransomware | 🔴 | Implementar antivirus, firewall e control de versións | 4 meses |
-| 8 | R10  | Conta do usuário  | Robo das credenciais | 🟠 | Establecer requisitos de contrasinal e MFA | 2 semanas | 
-| 9  | R04  | Administradores de sistemas  | Phishing no correo corporativo | 🟡 | Charlas de concienciación aos traballadores da empresa | 1 mes |
-| 10  | R07 | Equipos de usuario | Infección por malware | 🟡  | Rexistrar e limitar o tráfico entrante e sainte dos equipos de usuario | 1 mes |
+| 6 | R01 | Servidor web (app clientes) | Posibilidade de inxección | 🔴 | Securizar o código | 1 meses |
+| 7 | R01 | Servidor web (app clientes) | Posibilidade de ataque DDOS | 🔴 | Adquirir un dispositivo appliance anti-DDOS | 2 semanas |
+| 8 | R08 | Datos críticos| Ransomware | 🔴 | Implementar antivirus, firewall e control de versións | 4 meses |
+| 9 | R10  | Conta do usuário  | Robo das credenciais | 🟠 | Establecer requisitos de contrasinal e MFA | 2 semanas | 
+| 10  | R04  | Administradores de sistemas  | Phishing no correo corporativo | 🟡 | Charlas de concienciación aos traballadores da empresa | 1 mes |
+| 11  | R07 | Equipos de usuario | Infección por malware | 🟡  | Rexistrar e limitar o tráfico entrante e sainte dos equipos de usuario | 1 mes |
 
 ---
 
@@ -74,6 +75,7 @@
 | ID Risco | Opción elixida | Xustificación |
 |---|---|---|
 | R01 | Mitigar | O código será securizado con ferramentas modernas, reducindo en grande medida o risco |
+| R01 | Mitigar | O dispositivo será mercado evitando así os ataques|
 | R02 | Mitigar | O código será securizado con ferramentas modernas, reducindo en grande medida o risco |
 | R03 | Transferir | Asegurar a redundancia do servizo contratando unha empresa externa para obter dispoñibilidade. Esto consigue un mellor servizo por un prezo razoable |
 | R05 | Mitigar | Securizar a rede supón un beneficio enorme para a empresa que lle permitirá operar sin interrupción cumplindo a lei |
