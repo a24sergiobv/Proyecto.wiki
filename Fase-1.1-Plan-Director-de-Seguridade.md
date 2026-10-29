@@ -37,6 +37,7 @@
 | A10 | Datos de proxectos | Software | Dirección | Critica |
 | A11 | Datos de contratos | Software | Dirección | Critica |
 | A12 | Datos de código fonte  | Software | Dirección | Critica |
+| A13 | Licencias dos programas  | Software | Dpto. TI | Alta |
 
 > Engadide todos os activos relevantes que identifiquedes no escenario.
 
