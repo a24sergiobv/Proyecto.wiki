@@ -11,6 +11,7 @@
 | ID | Activo | Ameaza | Vulnerabilidade | Probabilidade (1-5) | Impacto (1-5) | Risco (P×I) | Nivel | Salvagarda proposta |
 |---|---|---|---|---|---|---|---|---|
 | R01 | Servidor web (app clientes) | Posibilidade de inxección | XSS (Cross-Site Scripting) | 5 | 5 | 25 | Crítico | Securizar o código |
+| R01 | Servidor web (app clientes) | Ataques DDos | Falta de dispositivo que bloquee os ataques DDOS | 5 | 5 | 25 | Crítico | Adquirir un dispositivo appliance anti-DDoS  |
 | R02 | Base de datos clientes | Posibilidad de inxección  | XSS (Cross-Site Scriptiing) | 5  | 5  | 25  | Crítico | Securizar o código  |
 | R03 | Base de datos | Posibilidade de robo da infromacion. No podese recuperar. | Falta de redundancia e copias de seguridade dos datos.  | 5  |  5 | 25  | Crítico | Realizar cópias de seguridade periódicas. |
 | R04 | Administradores de sistemas  |  Posibilidad de phishing  |  Falta de concienciación dos traballadores de IT  | 1  | 5  | 5  | alto | Charlas de concienciación ao personal informático.  |
