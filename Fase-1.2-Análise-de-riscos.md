@@ -12,13 +12,13 @@
 |---|---|---|---|---|---|---|---|---|
 | R01 | Servidor web (app clientes) | Posibilidade de inxección | XSS (Cross-Site Scripting) | 5 | 5 | 25 | Crítico | Securizar o código |
 | R02 | Base de datos clientes | Posibilidad de inxección  | XSS (Cross-Site Scriptiing) | 5  | 5  | 25  | Crítico | Securizar o código  |
-| R08 | Base de datos | Pérdida de información | Falta de redundancia e copias de seguridade dos datos.  | 5  |  5 | 25  | Crítico | Realizar cópias de seguridade periódicas. |
-| R03 | Administradores de sistemas   |  Posibilidad de phishing  | 5  | 5  | 25  | alto | Charlas de concienciación ao personal informático.  |
-| R04 | Red WiFi corporativa | Intrusión o pivoting  | WiFi sen segmentación e ausencia de Firewall  | 5 | 5  | 25  | Crítico  | Segmentar a rede en VLANs e despregar un fierwall |
-| R05 | Conexión remota Madrid | Posibilidad de sniffing   | Uso de protocolos  anticuados (telnet)  | 5  | 5  | 25  | Crítico | Utilizar VPN o SSH  |
-| R06 | Equipos de usuario | Infección por malware | Acceso sen control á rede dende equipos da empresa | 2 | 3 | 6 | Medio | Rexistrar e limitar o tráfico entrante e sainte dos equipos de usuario |
-| R07 | Datos críticos | Ransomware  | Falta de antivirus/firewall/control de versións  | 5  | 5  | 25 | Crítico  | Implementar antivirus, firewall e control de versións |
-| R07  | Datos críticos | Filtración de datos | infección por malware  |  5  | 5  | 25 | Crítico  | Mantener monitorizada a rede da empresa e os dispositivos conectados.  |
+| R03 | Base de datos | Pérdida de información | Falta de redundancia e copias de seguridade dos datos.  | 5  |  5 | 25  | Crítico | Realizar cópias de seguridade periódicas. |
+| R04 | Administradores de sistemas  |  Posibilidad de phishing  |  Falta de concienciación dos traballadores de IT  | 1  | 5  | 5  | alto | Charlas de concienciación ao personal informático.  |
+| R05 | Red WiFi corporativa | Intrusión o pivoting  | WiFi sen segmentación e ausencia de Firewall  | 5 | 5  | 25  | Crítico  | Segmentar a rede en VLANs e despregar un fierwall |
+| R06 | Conexión remota Madrid | Posibilidad de sniffing   | Uso de protocolos  anticuados (telnet)  | 5  | 5  | 25  | Crítico | Utilizar VPN o SSH  |
+| R07 | Equipos de usuario | Infección por malware | Acceso sen control á rede dende equipos da empresa | 2 | 3 | 6 | Medio | Rexistrar e limitar o tráfico entrante e sainte dos equipos de usuario |
+| R08 | Datos críticos | Ransomware  | Falta de antivirus/firewall/control de versións  | 4  | 5  | 20 | Crítico  | Implementar antivirus, firewall e control de versións |
+| R09  | Datos críticos | Filtración de datos | infección por malware  |  5  | 5  | 25 | Crítico  | Mantener monitorizada a rede da empresa e os dispositivos conectados.  |
 
 
 ## Mapa de calor de riscos
