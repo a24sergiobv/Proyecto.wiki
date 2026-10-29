@@ -50,7 +50,7 @@
 | 2 | R02 | Base de datos clientes | Posibilidad de inxección | 🔴 | Securizar o código | 1 mes |
 | 3 | R03 | Base de datos | Posibilidade de robo da infromacion. No podese recuperar. | 🔴 | Realizar copias de seguridade periodicas ou semanales.  |  1 mes |
 | 4 | R05 | Red WiFi corporativa | Intrusión o pivoting | 🔴 | Segmentar a rede en VLANs e despregar un fierwall | 3 meses |
-|5 | R06 | Conexión remota Madrid | Posibilidad de sniffing   | Uso de protocolos  anticuados (telnet) | Usar VPN o SSH | 2 meses |
+|5 | R06 | Conexión remota Madrid | Posibilidad de sniffing   | 🔴 | Usar VPN o SSH | 2 meses |
 | 6 | R01 | Servidor web (app clientes) | Posibilidade de inxección | 🔴 | Securizar o código| 1 meses |
 | 7 | R08 | Datos críticos| Ransomware | 🔴 | Implementar antivirus, firewall e control de versións | 4 meses |
 | 8 | R10  | Conta do usuário  | Robo das credenciais | 🟠 | Establecer requisitos de contrasinal e MFA | 2 semanas | 
@@ -80,3 +80,4 @@
 | R08 | Mitigar | A implementación dun software antivirus e un firewall son cruciais para o funcionamento da empresa  |
 | R09 | Mitigar  |  Manter a rede monitorizada supón unha mellora para a empresa a la hora da detección dos sistemas infectados por malware|
 | R10 | Mitigar  | Establecer politica de contrasinais con periodos límites de cambio.  |
+
