@@ -56,6 +56,8 @@
 | Xestión de servizos informáticos | Non se coñece o estado do certificado nin cando caduca | ❌ Inexistente |
 | Acceso remoto | Utilizan metodos de comunicación anticuados (telnet) para acceder á rede da empresa | ⚠️ Deficiente |
 | Xestión de servidores | Sen control de servizos ou versións de SO | ❌ Inexistente |
+| Xestión de servidores | Sen redundancia, no temos SAI. | ❌ Inexistente |
+
 
 ### 2.3 Nivel de madurez estimado
 
@@ -84,6 +86,7 @@ A empresa carece dun plan director de seguridade apropiado para garantir o cumpl
 | Establecer control de permisos | Principio de mínimo acceso | 8 meses |
 | Cifrar de discos | Aplicar cifrado bitlocker a todos os discos | 7 meses |
 | Limitar acceso remoto | Usuarios remotos sempre utilizarán o ordenador da empresa, acceso remoto únicamente mediante VPN, acceso con dispositivos persoais restrinxido únicamente ao correo | 9 meses |
+| Asegurar alta disponibilidade | Adquirir un SAI para o funcionamento apropiado do servidor en situaciones críticas. | 9 meses |
 ---
 
 ## 4. Proxectos e iniciativas priorizadas
