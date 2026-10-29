@@ -19,6 +19,7 @@
 | R07 | Equipos de usuario | Infección por malware | Acceso sen control á rede dende equipos da empresa | 2 | 3 | 6 | Medio | Rexistrar e limitar o tráfico entrante e sainte dos equipos de usuario |
 | R08 | Datos críticos | Ransomware  | Falta de antivirus/firewall/control de versións  | 4  | 5  | 20 | Crítico  | Implementar antivirus, firewall e control de versións |
 | R09  | Datos críticos | Filtración de datos | infección por malware  |  5  | 5  | 25 | Crítico  | Mantener monitorizada a rede da empresa e os dispositivos conectados.  |
+| R10  | Conta do usuário  | Robo das credenciais | Falta da política de contrasinais e MFA |  3  | 5  | 15 | Alto  | Establecer requisitos de contrasinal e MFA |
 
 
 ## Mapa de calor de riscos
