@@ -51,6 +51,7 @@
 | Copias de seguridade | Sen procedemento documentado | ❌ Inexistente |
 | Rede | WiFi sen segmentación | ⚠️ Deficiente |
 | Rede | Non existe documentación das direccións IP de cada equipo | ❌ Inexistente |
+| Rede | Sin protección contra ataques DDos | ❌ Inexistente |
 | Seguridade de rede | Sen firewall | ❌ Inexistente |
 | Xestión de incidentes | Sen rexistro nin procedemento | ❌ Inexistente |
 | Actualizacións | Sen política de parches | ❌ Inexistente |
