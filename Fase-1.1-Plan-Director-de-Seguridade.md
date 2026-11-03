@@ -88,8 +88,8 @@ A empresa carece dun plan director de seguridade apropiado para garantir o cumpl
 | Establecer control de permisos | Principio de mínimo acceso | 8 meses |
 | Cifrar de discos | Aplicar cifrado bitlocker a todos os discos | 7 meses |
 | Limitar acceso remoto | Usuarios remotos sempre utilizarán o ordenador da empresa, acceso remoto únicamente mediante VPN, acceso con dispositivos persoais restrinxido únicamente ao correo | 9 meses |
-| Asegurar alta dispoñibilidade | Adquirir un SAI para o funcionamento apropiado do servidor en situaciones críticas. | 9 meses |
-| Asegurar disponibilidade do servidor | anti-DDoS  para asegurar un correcto funcionamento do servidor | 2 semanas |
+| Asegurar alta disponibilidade | Adquirir un SAI para o funcionamento apropiado do servidor en situaciones críticas. | 9 meses |
+| Asegurar disponibilidade do servidor | Adquirir un appliance anti-DDoS  para asegurar un correcto funcionamento do servidor | 2 semanas |
 ---
 
 ## 4. Proxectos e iniciativas priorizadas
@@ -98,10 +98,18 @@ A empresa carece dun plan director de seguridade apropiado para garantir o cumpl
 
 | Prioridade | Iniciativa | RA/Risco que mitiga | Custo estimado | Prazo |
 |---|---|---|---|---|
-| 1 | [...] | [...] | [...] | [...] |
-| 2 | [...] | [...] | [...] | [...] |
+| 1 | Monitorización da rede e dos dispositivos conectados  | R10 (Filtración de datos críticos) | A determinar | 2 mes |
+| 2| Securización do código con ferramentas modernas  | R03, R01 (Inxección XSS na base de datos e na app web) | A determinar | 1 mes |
+| 3 | Copias de seguridade periódicas e redundancia  | R04 (Perda irrecuperable de datos)| A determinar | 2 mes |
+| 4  |Segmentación en VLANs e despregamento de Firewall | R06 (Intrusión ou pivoting na WiFi)  | A determinar | 3 meses |
+| 5  |Implantación de conexións seguras (VPN ou SSH) | R07 (Sniffing na conexión remota dende Madrid)  | A determinar | 2 meses |
+| 6  |Despregamento de dispositivo/appliance Anti-DDoS| R01 (Ataques DDoS ao servidor web)  | A determinar | 1 mes] |
+| 7  |Protección Endpoint (Antivirus, Firewall) e control de versións | R09 (Ransomware en datos críticos)  | A determinar | 4 meses |
+| 8 | Implementación de MFA e nova política de contrasinais | R11 (Roubo de credenciais de usuario) | Baixo / Interno | 2 semanas |
+| 9 | Plan de concienciación en ciberseguridade contra Phishing | R05 (Phishing aos administradores de sistemas) | Baixo / Interno | 3 mes |
+| 10 | Rexistro e limitación de tráfico (entrante/saínte) | R07 (Infección por malware nos equipos de usuario) | A determinar | 4 mes |
 
----
+
 
 ## 5. Marco de referencia utilizado
 
@@ -110,13 +118,12 @@ A empresa carece dun plan director de seguridade apropiado para garantir o cumpl
 - **INCIBE — Protege tu empresa:** guía de referencia para PEMEs españolas, publicada polo organismo nacional de ciberseguridade.
 - **[Engadir: ISO 27001 / ENS / NIST CSF / outro]:** [xustificación de por que aplica a TechFlow]
 
----
-
 ## 6. Aprobación e revisión
 
 | Rol | Nome | Sinatura | Data |
 |---|---|---|---|
-| Responsable de seguridade | | | |
-| Dirección | | | |
+| Responsable de seguridade | Fernando | Fernando | 3-11-26 |
+| Dirección | Sergio | Sergio | 3-11-26 |
+| Documental | Cesar | Cesar | 3-11-26 |
 
-> **Revisión prevista:** [data, habitualmente anual ou tras un incidente]
+> **Revisión prevista:** [Anual]
