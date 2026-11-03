@@ -11,16 +11,16 @@
 | ID | Activo | Ameaza | Vulnerabilidade | Probabilidade (1-5) | Impacto (1-5) | Risco (P×I) | Nivel | Salvagarda proposta |
 |---|---|---|---|---|---|---|---|---|
 | R01 | Servidor web (app clientes) | Posibilidade de inxección | XSS (Cross-Site Scripting) | 5 | 5 | 25 | Crítico | Securizar o código |
-| R01 | Servidor web (app clientes) | Ataques DDos | Falta de bloqueo ante ataques DDOS | 5 | 5 | 25 | Crítico | Adquirir un dispositivo appliance anti-DDoS  |
-| R02 | Base de datos clientes | Posibilidad de inxección  | XSS (Cross-Site Scriptiing) | 5  | 5  | 25  | Crítico | Securizar o código  |
-| R03 | Base de datos | Posibilidade de robo da infromacion. No podese recuperar. | Falta de redundancia e copias de seguridade dos datos.  | 5  |  5 | 25  | Crítico | Realizar cópias de seguridade periódicas. |
-| R04 | Administradores de sistemas  |  Posibilidad de phishing  |  Falta de concienciación dos traballadores de IT  | 1  | 5  | 5  | alto | Charlas de concienciación ao personal informático.  |
-| R05 | Red WiFi corporativa | Intrusión o pivoting  | WiFi sen segmentación e ausencia de Firewall  | 5 | 5  | 25  | Crítico  | Segmentar a rede en VLANs e despregar un fierwall |
-| R06 | Conexión remota Madrid | Posibilidad de sniffing   | Uso de protocolos  anticuados (telnet)  | 5  | 5  | 25  | Crítico | Utilizar VPN o SSH  |
-| R07 | Equipos de usuario | Infección por malware | Acceso sen control á rede dende equipos da empresa | 2 | 3 | 6 | Medio | Rexistrar e limitar o tráfico entrante e sainte dos equipos de usuario |
-| R08 | Datos críticos | Ransomware  | Falta de antivirus/firewall/control de versións  | 4  | 5  | 20 | Crítico  | Implementar antivirus, firewall e control de versións |
-| R09  | Datos críticos | Filtración de datos | infección por malware  |  5  | 5  | 25 | Crítico  | Manter monitorizada a rede da empresa e os dispositivos conectados.  |
-| R10  | Conta do usuário  | Robo das credenciais | Falta da política de contrasinais e MFA |  3  | 5  | 15 | Alto  | Establecer requisitos de contrasinal e MFA |
+| R02 | Servidor web (app clientes) | Ataques DDos | Falta de bloqueo ante ataques DDOS | 5 | 5 | 25 | Crítico | Adquirir un dispositivo appliance anti-DDoS  |
+| R03 | Base de datos clientes | Posibilidad de inxección  | XSS (Cross-Site Scriptiing) | 5  | 5  | 25  | Crítico | Securizar o código  |
+| R04 | Base de datos | Posibilidade de robo da infromacion. No podese recuperar. | Falta de redundancia e copias de seguridade dos datos.  | 5  |  5 | 25  | Crítico | Realizar cópias de seguridade periódicas. |
+| R05 | Administradores de sistemas  |  Posibilidad de phishing  |  Falta de concienciación dos traballadores de IT  | 1  | 5  | 5  | alto | Charlas de concienciación ao personal informático.  |
+| R06 | Red WiFi corporativa | Intrusión o pivoting  | WiFi sen segmentación e ausencia de Firewall  | 5 | 5  | 25  | Crítico  | Segmentar a rede en VLANs e despregar un fierwall |
+| R07 | Conexión remota Madrid | Posibilidad de sniffing   | Uso de protocolos  anticuados (telnet)  | 5  | 5  | 25  | Crítico | Utilizar VPN o SSH  |
+| R08 | Equipos de usuario | Infección por malware | Acceso sen control á rede dende equipos da empresa | 2 | 3 | 6 | Medio | Rexistrar e limitar o tráfico entrante e sainte dos equipos de usuario |
+| R09 | Datos críticos | Ransomware  | Falta de antivirus/firewall/control de versións  | 4  | 5  | 20 | Crítico  | Implementar antivirus, firewall e control de versións |
+| R10  | Datos críticos | Filtración de datos | infección por malware  |  5  | 5  | 25 | Crítico  | Manter monitorizada a rede da empresa e os dispositivos conectados.  |
+| R11  | Conta do usuário  | Robo das credenciais | Falta da política de contrasinais e MFA |  3  | 5  | 15 | Alto  | Establecer requisitos de contrasinal e MFA |
 
 
 ## Mapa de calor de riscos
