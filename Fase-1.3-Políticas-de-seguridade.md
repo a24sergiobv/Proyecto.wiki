@@ -7,7 +7,7 @@
 | P01 | Política de contrasinais e autenticación | R02 | Todos os empregados | Anexo A |
 | P02 | Política de copias de seguridade | R0X | Dpto. TI | Anexo B |
 | P03 | Política de uso da rede corporativa | R03 | Todos os empregados | Anexo C |
-| [P0X] | [...] | [...] | [...] | [...] |
+| P04 | Política de desenvolvemento seguro de aplicacións | R01 (inxección na aplicación web), R03 (inxección na base de datos) | Desenvolvedores e persoal de TI | Anexo D |
 
 ---
 
