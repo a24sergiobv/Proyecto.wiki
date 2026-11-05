@@ -29,7 +29,7 @@ Cada política que redactedes/adaptedes debe incluír:
 
 # Política de Contrasinais e Autenticación
 **TechFlow Solutions S.L.**  
-Versión 1.0 | Data: [data] | Aprobado por: [cargo]
+Versión 1.0 | Data: [data] | Aprobado por: Dirección
 
 ---
 
