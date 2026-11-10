@@ -104,7 +104,6 @@ O procedemento está relacionado coa Política de Monitorización e Xestión de 
 | **Leccións aprendidas** | Reforzar a protección dos equipos e da rede, comprobar que as copias de seguridade se realizan correctamente e verificar que os equipos infectados poden illarse rapidamente. |
 | **Cambios nas políticas ou medidas** | Aplicar as medidas do risco R09: antivirus, firewall e control de versións. Reforzar tamén as copias de seguridade e a súa verificación. |
 
-**Xustificación da perigosidade:** considérase crítico porque o ransomware cifrou información de traballo e datos de proxectos de clientes nun recurso compartido. O feito de que o servidor web non estea afectado limita o alcance coñecido, pero non reduce a gravidade do cifrado dos datos afectados.
 
 ## Incidente 2: O email que non debeu enviarse
 
@@ -126,9 +125,6 @@ O procedemento está relacionado coa Política de Monitorización e Xestión de 
 | **Leccións aprendidas** | Revisar coidadosamente os destinatarios e os documentos adxuntos antes de enviar correos, especialmente cando conteñen información confidencial de clientes. |
 | **Cambios nas políticas ou medidas** | Reforzar a formación dos empregados e establecer un procedemento de comprobación dos destinatarios e anexos antes do envío de información confidencial. |
 
-**Xustificación da perigosidade:** considérase alto de maneira provisional porque a información comercial confidencial chegou a unha empresa competidora. A gravidade definitiva dependerá do contido do ficheiro, do uso que faga del o destinatario e das consecuencias para a empresa B.
-
-**Nota:** nos documentos 1.1–1.3 non aparece unha medida específica de prevención do envío accidental de correos. Por iso, no incidente 2, a revisión de destinatarios e anexos é unha proposta de mellora, non unha medida que xa figure expresamente no PDS.
 
 
 ## Incidente 3: Acceso sospeitoso ás 3 da mañá
